@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Meine Website</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background-color: #1e1e1e;
+      color: white;
+    }
+    h1 {
+      color: #4CAF50;
+    }
+    button {
+      padding: 10px 20px;
+      background: #4CAF50;
+      border: none;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Willkommen auf meiner Website 🚀</h1>
+  <p>Ich habe das selbst gemacht!</p>
+  <button onclick="alert('Nice!')">Klick mich</button>
+
+</body>
+</html>
+
